@@ -9,14 +9,14 @@
 We propose a benchmark where we leverage Stable Diffusion and design a rule-based method to dynamically generate novel images, questions and the corresponding answers.
 
 <div>
-    <img src="./figure/dysca_framework.svg" width="96%" height="96%">
+    <img src="https://github.com/Robin-WZQ/Dysca/tree/main/figure/dysca_framework.svg" width="96%" height="96%">
 </div>
 
 <p align="center">Figure 1. Overview of the automatic pipeline in Dysca for generating VQAs, cleaning VQAs and evaluating LVLMs.</p>
 
 <br> </br>
 <div align=center>
-  <img src="./figure/subtasks.svg" width="40%" height="40%">
+  <img src="https://github.com/Robin-WZQ/Dysca/tree/main/figure/subtasks.svg" width="40%" height="40%">
 </div>
 
 <p align="center">Figure 2. The available subtasks of our Dysca.</p>
